@@ -4,7 +4,9 @@ A sophisticated 3D cell analysis and visualization tool for processing biologica
 
 ## 🚀 Live Demo
 
-[Streamlit App Link - Coming Soon]
+[https://3dtool-jalal.streamlit.app/](https://3dtool-jalal.streamlit.app/)
+
+If Streamlit shows a sleeping-app screen, click **Yes, get this app back up!** and wait for it to start.
 
 ## 📋 Features
 
@@ -158,7 +160,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 For technical support or questions:
 - **Email**: jalal.rahbani@hotmail.com
-- **Website**: [Personal Website](https://jalalrahbani.github.io/-jalal-website/)
+- **Website**: [Personal Website](https://jalalrahbani.github.io/JalalWebsite/)
 - **GitHub**: [@jalalrahbani](https://github.com/jalalrahbani)
 
 ## 📄 License
